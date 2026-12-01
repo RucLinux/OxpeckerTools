@@ -8,7 +8,7 @@ SEO · 线路 · 路由 · 端口 · **安全自检** · DNS · TLS · 可用性
 **官网：** [海南仙岛 https://www.myzhenai.com.cn/](https://www.myzhenai.com.cn/)  
 **可执行文件名（当前发布）：** `OxpeckerTools.exe`（产品中文名：牛椋鸟站长工具；英文品牌：OxpeckerTools）
 
-![主界面](https://raw.githubusercontent.com/RucLinux/OxpeckerTools/main/_20261119144947_505_176.png)
+![主界面]([[https://raw.githubusercontent.com/RucLinux/OxpeckerTools/main/_20261119144947_505_176.png](https://github.com/RucLinux/OxpeckerTools/blob/main/oxpecker.png)](https://github.com/RucLinux/OxpeckerTools/blob/main/oxpecker.png))
 
 ---
 

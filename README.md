@@ -58,8 +58,6 @@ SEO · 线路 · 路由 · 端口 · **安全自检** · DNS · TLS · 可用性
 - 未授权第三方扫描  
 - 渗透利用、爆破、绕过他人防护  
 
-运行时**不依赖 Python**；发布包已带 Qt 运行库。
-
 ---
 
 ## 功能一览
@@ -82,23 +80,11 @@ SEO · 线路 · 路由 · 端口 · **安全自检** · DNS · TLS · 可用性
 
 ## 终端用户快速开始
 
-1. 安装或解压**完整**发布目录（不要只拷贝单个 `.exe`）。  
-2. 双击 `WoodpeckerTools.exe`。  
+1. 安装安装包进行安装。  
+2. 双击 `oxpeckerTools.exe`。  
 3. 打开 **安全检测** → **勾选授权声明** → 填写你的 URL → **开始安全检测**。
 
 首次运行会在 exe 同级生成 `data/`（任务历史、审计、误报）。属正常现象。
-
-发布包典型结构：
-
-```text
-WoodpeckerTools_YYYYMMDD/
-  WoodpeckerTools.exe
-  Qt6*.dll / platforms / ...
-  images/          # 图标与关于页收款码等（请保留）
-  resources/       # 安全规则
-  docs/            # 说明文档
-  使用说明.txt
-```
 
 ---
 
